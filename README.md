@@ -49,7 +49,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. There is no database to set up: with `DATABASE_URL` empty
+Open http://localhost:3000 once the dev server reports it is ready. There is no database to set up: with `DATABASE_URL` empty
 the app runs [PGlite](https://pglite.dev), a real Postgres compiled to WebAssembly, storing
 its data in `./.pglite`. It migrates and seeds itself on first request with eleven common US
 cards and sixty merchants. Your wallet starts empty on purpose: a recommendation is only
