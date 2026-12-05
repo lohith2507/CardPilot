@@ -447,7 +447,7 @@ serverless invocation can't race to alter the schema.
 | `npm run dev` | Development server |
 | `npm run build` | Production build |
 | `npm start` | Serve the production build |
-| `npm run lint` | Run ESLint |
+| `npm run lint` | Run ESLint across the project |
 | `npm test` | Engine and matching unit tests (Vitest, single run) |
 | `npm run test:watch` | Vitest in watch mode |
 | `npm run db:generate` | Regenerate SQL migrations after editing `db/schema.ts` |
