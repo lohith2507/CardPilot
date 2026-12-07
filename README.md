@@ -67,7 +67,7 @@ that plainly exist.
 
 The winning card is **arithmetic, not a language model's opinion**. `lib/engine/score.ts` is
 pure TypeScript with no database or network access, which is why it can be exercised
-exhaustively in `lib/engine/score.test.ts`. It handles, in order:
+exhaustively in `lib/engine/score.test.ts` (run it with `npm test`). It handles, in order:
 
 1. Drop cards the merchant won't accept (Costco warehouses take Visa only).
 2. Match the best earn rule by merchant category code, respecting validity windows,
