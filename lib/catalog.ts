@@ -93,6 +93,10 @@ export async function loadCatalog(
   });
 }
 
+/**
+ * Logged purchases for one user, joined to the card that paid for each one.
+ * Oldest first (`occurredAt` ascending), at most `limit` rows (default 30).
+ */
 export async function loadTransactions(db: Db, userId: number, limit = 30) {
   return db
     .select({
