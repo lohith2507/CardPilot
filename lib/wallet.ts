@@ -129,6 +129,10 @@ export async function loadWallet(
   });
 }
 
+/**
+ * Maps a stored earn-rule row onto the engine rule shape used by ranking.
+ * Copies matching fields through and treats capPeriod as a CapPeriod.
+ */
 export function toEngineRule(r: s.EarnRule): EngineRule {
   return {
     id: r.id,
