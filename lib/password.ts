@@ -23,6 +23,11 @@ export async function hashPassword(password: string): Promise<string> {
   return `scrypt$${N}$${R}$${P}$${salt.toString("base64url")}$${derived.toString("base64url")}`;
 }
 
+/**
+ * Verifies a password against a stored scrypt hash in the format written by hashPassword.
+ * Returns false when the encoding is malformed or the password does not match,
+ * and compares the derived key in constant time.
+ */
 export async function verifyPassword(password: string, encoded: string): Promise<boolean> {
   const parts = encoded.split("$");
   if (parts.length !== 6 || parts[0] !== "scrypt") return false;
