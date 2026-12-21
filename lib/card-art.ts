@@ -31,6 +31,10 @@ const DEMO_CARD_ART_ALIASES: Record<string, string> = {
   "costco-anywhere-visa-credit-card": "costco-anywhere-visa",
 };
 
+/**
+ * Turns an issuer/product string into a lookup key: lowercase, "american express"
+ * collapsed to "amex", non-alphanumerics to hyphens, and leading or trailing hyphens removed.
+ */
 function normalizeArtKey(value: string): string {
   return value
     .toLowerCase()
