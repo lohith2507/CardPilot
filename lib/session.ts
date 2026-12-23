@@ -29,6 +29,10 @@ export async function resolveUserId(): Promise<number> {
   redirect("/login");
 }
 
+/**
+ * Signed-in session for a page that requires an account. Redirects to /login
+ * when there is no session, and to /change-password when the user must change it.
+ */
 export async function requireSession(): Promise<Session> {
   const session = await currentSession();
   if (!session) redirect("/login");
