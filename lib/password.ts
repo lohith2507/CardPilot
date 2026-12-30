@@ -51,6 +51,7 @@ export async function verifyPassword(password: string, encoded: string): Promise
   return timingSafeEqual(derived, expected);
 }
 
+/** Trims surrounding whitespace and lowercases an email so lookups ignore case. */
 export function normalizeEmail(email: string): string {
   return email.trim().toLowerCase();
 }
